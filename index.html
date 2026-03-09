@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Snake Web</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="panel">
+        <header class="panel-header">
+          <div>
+            <h1>贪吃蛇</h1>
+            <p class="subtitle">方向键控制，吃到食物可得分</p>
+          </div>
+          <div class="score-wrap">
+            <span class="score-label">分数</span>
+            <strong id="score">0</strong>
+          </div>
+        </header>
+
+        <div class="board-wrap">
+          <canvas id="game-board" width="600" height="600" aria-label="贪吃蛇游戏画布"></canvas>
+          <div id="overlay" class="overlay">
+            <p id="overlay-text">点击“开始游戏”开始</p>
+          </div>
+        </div>
+
+        <div class="controls">
+          <button id="start-btn" class="btn primary" type="button">开始游戏</button>
+          <button id="restart-btn" class="btn" type="button">重新开始</button>
+        </div>
+
+        <p id="status" class="status">准备就绪</p>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
